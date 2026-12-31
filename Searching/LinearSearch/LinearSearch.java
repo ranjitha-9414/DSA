@@ -1,7 +1,7 @@
-package Searching;
-import java.util.Scanner;
+package Searching.LinearSearch;
 
-public class LinearSearch1 {
+import  java.util.*;
+public class LinearSearch {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the size of an array: ");
@@ -14,9 +14,7 @@ public class LinearSearch1 {
 
         System.out.println("Enter the key to be searched: ");
         int key = sc.nextInt();
-        LinearSearch(arr, key);
-    }
-    public static void LinearSearch(int arr[], int key) {
+
         for(int i = 0; i< arr.length; i++) {
             if(arr[i] == key) {
                 System.out.println("Key found");

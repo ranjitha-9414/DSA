@@ -1,4 +1,4 @@
-package Searching;
+package Searching.BinarySearch;
 import java.util.Scanner;
 
 public class BinarySearch3 {
